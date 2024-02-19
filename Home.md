@@ -1,5 +1,7 @@
-Welcome to the webdeck wiki!
+Welcome to the Webdeck wiki!
 
-Helpfull info
+Here you will find a lot of helpful tip and trick.
 
-- [how to create a plugin](/test)
+### Helpful info
+
+- [how to create a plugin](/[test](https://github.com/webdeckjs/webdeck/wiki/How-to-create-plugins))
