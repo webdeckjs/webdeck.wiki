@@ -100,8 +100,17 @@ To finish the configuration and make the plugin consumable we first must setup G
 
 <img width="331" alt="image" src="https://github.com/webdeckjs/webdeck/assets/1041335/e75ea818-d59d-45fb-ae61-7fbf8fa69aad">
 
-From here we must choose gt-pages and click save. You should then after a few minutes reload the page and see you github pages configured.
+From here we must choose `gh-pages` and click save. You should then after a few minutes reload the page and see you Github pages configured. Now lets finaly complete this setup by navigating back to the repo main mage and clicking on the gear icon on the right. 
 
 <img width="318" alt="image" src="https://github.com/webdeckjs/webdeck/assets/1041335/e5db742c-04fd-4df9-99c3-87cb1acb5ce9">
 
+Here we will click the tick box of github pages and also add a webdeck-plugin tag so its easier to be discoved.
+
+<img width="606" alt="image" src="https://github.com/webdeckjs/webdeck/assets/1041335/25ffbef9-c52d-4d3e-b51d-9bd9faff14a8">
+
+And that it, copy the repo link and paste into webdeck to test out that you live application is working.
+
+Nice work!
+
+---
 
