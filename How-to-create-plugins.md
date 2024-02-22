@@ -114,5 +114,61 @@ Nice work!
 
 ### 4. Writing the plugin
 
-// enter how to write the plugin
+Now that we got the plugin all configured and development environment setup, lets do some coding. Before we start there we must understand what going on in the main App.js file,
+
+We have two function 
+
+#### onPress (config) => void
+
+This function fire when user click the button, this is the main piece of code to trigger something to happen, you can put anything here to trigger. Here we will open the link.
+
+#### App ({ config, setConfig }) => FC
+
+The App component to render to the screen, this should be all you config and setting the user can control. Her we allow the user to configure the link
+
+--
+
+Lets start with the App, we want an input to allow the user to choose what link to open, its very simple so here the code example:
+
+```tsx
+const App = ({ config, setConfig }) => {
+  return (
+    <div style={styles} >
+      <h3>hotlinker plugin</h3>
+      <div className="setting">
+        <label htmlFor="link">link: </label>
+        <input 
+          type="text" 
+          name="link" 
+          placeholder="http://" 
+          onChange={(e) => setConfig({ link: e.target.value }) } 
+          value={config.link || ""} 
+        />
+      </div>
+    </div>
+  )
+};
+```
+
+here we receve two vaues, `config` and a `setConfig` value, usual react state stuff, once input changes we store the new config under `.link` prop, we can then next open a new tab with that link, so here the simple code for onPress:
+
+```js
+export const onPress = ({ config }) => {
+  if(config.link) {
+    window.open(config.link, "_blank");
+  }
+}
+```
+
+and that it, test it out on webdeck and you will see it in action:
+
+<img width="522" alt="image" src="https://github.com/webdeckjs/webdeck/assets/1041335/261a61f9-6ba7-4fdd-b62f-2f2220d4d0b8">
+
+
+<img width="534" alt="image" src="https://github.com/webdeckjs/webdeck/assets/1041335/c5a6287e-400e-418d-922a-f2a4397a7bf7">
+
+
+
+Have fun with you own plugin
+
 
