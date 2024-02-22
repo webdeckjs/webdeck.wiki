@@ -167,8 +167,12 @@ and that it, test it out on webdeck and you will see it in action:
 
 <img width="534" alt="image" src="https://github.com/webdeckjs/webdeck/assets/1041335/c5a6287e-400e-418d-922a-f2a4397a7bf7">
 
-
+Push you changes and you have a working plugin anyone can use.
 
 Have fun with you own plugin
+
+---
+
+Plugin url: https://github.com/Kivylius/hotlinker
 
 
