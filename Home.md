@@ -17,3 +17,8 @@ Plugins are the heart and soul of Webdeck, anyone can create them and the resour
 ### Dependencies
 
 To talk a little about plugin dependencies; We are using react as the fronted framework, module federation (plus some magic) as the plugin system and rsbuild as the bundler for each plugin. While the last two are not that important, react is, as you should start be writing react code. If you never writen any react code, I would recommend to look at some tutorials online, its not very complicated if you understand basic javascript and html/css. React was chosen as its the most popular framework and we believe it fits this purpose well. There nothing stopping from using any other frontend framework like Angular, Svelte or even web-components, however you mileage may very and bundles will be way bigger potentialy. 
+
+### Documentation
+
+We have already provided the link above for how to get started with template and that a good starting point, if you need to learn more about plugin api, there plenty of documentation on that.
+- [Plugin API](https://github.com/webdeckjs/webdeck/wiki/How-to-create-plugins)
