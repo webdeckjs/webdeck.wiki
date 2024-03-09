@@ -85,7 +85,7 @@ The App component to render to the screen, this should be all you config and set
 
 --
 
-That it, test it out on webdeck and you will see it in action: Check out the the [Plugin API docs]() to learn more.
+That it, test it out on webdeck and you will see it in action: Check out the the [Plugin API docs](https://github.com/webdeckjs/webdeck/wiki/Plugin-API) to learn more.
 
 
 ## 3. Publishing
