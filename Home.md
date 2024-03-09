@@ -2,6 +2,11 @@
 
 Here you will find a lot of helpful tip and trick.
 
-### Helpful info
+## About
 
-- [how to create a plugin](https://github.com/webdeckjs/webdeck/wiki/How-to-create-plugins)
+Webdeck was created to fill a void of a multi-platform solution for physical and virtual decks. The goal from the start was to have everything be a plugin. From each button to evidently all USB drivers and and even UI. This mindset should allow us for fast expansion and versatility as the platform grows. Contributing is needed to keep this project alive, so please bring you ideas forward. We are looking forward to seeing what we can create!
+
+
+## Helpful info
+
+- [How to create a Plugin](https://github.com/webdeckjs/webdeck/wiki/How-to-create-plugins)
