@@ -22,3 +22,12 @@ To talk a little about plugin dependencies; We are using react as the fronted fr
 
 We have already provided the link above for how to get started with template and that a good starting point, if you need to learn more about plugin api, there plenty of documentation on that.
 - [Plugin API](https://github.com/webdeckjs/webdeck/wiki/How-to-create-plugins)
+
+## Drivers
+
+We currently only support the following drivers 
+
+- Stream deck 
+- Virtual deck 
+
+This was a concision decision to get something out to market first, and add other USB drivers support after. As the project grows, we are planing in imp lamenting a system, similar to plugins where contributers can add new drivers for there devices based on a spec file. Watch this space!
