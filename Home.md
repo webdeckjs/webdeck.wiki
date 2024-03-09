@@ -31,3 +31,6 @@ We currently only support the following drivers
 - Virtual deck 
 
 This was a concision decision to get something out to market first, and add other USB drivers support after. As the project grows, we are planing in imp lamenting a system, similar to plugins where contributers can add new drivers for there devices based on a spec file. Watch this space!
+
+## Contributing
+If you would like to contribute to this application by adding new features or improve existing ones, please checkout the readme.md.
