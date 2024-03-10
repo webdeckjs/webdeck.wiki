@@ -4,9 +4,20 @@ Here all the functionality of the plugin api, all params are displayed
 
 ## Plugin API
 
-### `onPress = ({ config, setIcon }) => void`
+### `onPress = (params) => void`
 
 This function fire when user click the button, this is the main piece of code to trigger something to happen, you can put anything here to trigger. 
+
+#### `params: Object`
+
+| name | Type | Description |
+| :--- | :----: | :--- |
+| config | `object` | see config example bellow   |
+| icon | `string` | Icon string e.g "on" or "default" |
+| keyIndex | `number` | The current index of key this plugin is assigned |
+| plugin | `string` | Your plugin name as seen by webdeck
+| setIcon | `fn(string)` | see setIcon example bellow.
+| title | `string` | Subtitle given to you plugin.
 
 #### `config: Object`
 
