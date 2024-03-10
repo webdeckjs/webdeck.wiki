@@ -107,4 +107,9 @@ Congratulation! Have fun with you own plugin!
 
 ---
 
-Hotlink plugin we just wrote: https://github.com/Kivylius/hotlinker for reference.
+## 4. Refrences
+
+Here a list of refrences to help you on you plugin creation path.
+
+- [hotlinker plugin](https://github.com/Kivylius/hotlinker)
+- [Plugin API](https://github.com/webdeckjs/webdeck/wiki/Plugin-API)
