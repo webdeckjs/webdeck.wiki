@@ -21,7 +21,7 @@ To talk a little about plugin dependencies; We are using react as the fronted fr
 ### Documentation
 
 We have already provided the link above for how to get started with template and that a good starting point, if you need to learn more about plugin api, there plenty of documentation on that.
-- [Plugin API](https://github.com/webdeckjs/webdeck/wiki/Plugin-API
+- [Plugin API](https://github.com/webdeckjs/webdeck/wiki/Plugin-API)
 
 ## Drivers
 
