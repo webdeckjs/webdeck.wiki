@@ -9,7 +9,8 @@ The easiest way to get plugin created is to use the premade template, it has the
 
 ## 1. Use Template
 
-- https://github.com/webdeckjs/webdeck-plugin-template
+- `JavaScript` - https://github.com/webdeckjs/webdeck-plugin-template
+- `TypeScript` - comming soon.
 
 From here you can click on the `Use this template` button. 
 
