@@ -12,7 +12,7 @@ This function fire when user click the button, this is the main piece of code to
 
 | name | Type | Description |
 | :--- | :----: | :--- |
-| config | `object` | see config example bellow   |
+| config | `object` | see [config](#config-object) example bellow   |
 | icon | `string` | Icon string e.g "on" or "default" |
 | keyIndex | `number` | The current index of key this plugin is assigned |
 | plugin | `string` | Your plugin name as seen by webdeck
