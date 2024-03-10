@@ -4,14 +4,14 @@ Here all the functionality of the plugin api, all params are displayed
 
 ## Plugin API
 
-### `export const onPress = (config) => void`
+### `onPress = (config) => void`
 
-### `export const App = ({ config, setConfig }) => JSX`
+### `App = ({ config, setConfig }) => JSX`
 
-### `export const manifest = Object`
+### `manifest = Object`
 
-### `export const init = (config, deck) => function`
+### `init = (config, deck) => function`
 
-### `export const onPressDown = (config) => void`
+### `onPressDown = (config) => void`
 
-### `export const onPressUp = (config) => void`
+### `onPressUp = (config) => void`
