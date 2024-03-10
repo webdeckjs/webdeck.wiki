@@ -48,6 +48,23 @@ export const onPress = ({ setIcon }) => {
 
 ### `App = ({ config, setConfig }) => JSX`
 
+The App component is renderd on the screen when the plugin is selected, this should have all your config and setting the user can control.
+
+```tsx
+const App = (props) => {
+  return (
+    <div>
+      <label htmlFor="link">link: </label>
+      <input
+        name="link" 
+        onChange={(e) => props.setConfig({ myLink: e.target.value }) } 
+        value={props.config.myLink|| ""} 
+      />
+    </div>
+  )
+};
+```
+
 ### `manifest = Object`
 
 ### `init = (config, deck) => function`
