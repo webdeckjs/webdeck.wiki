@@ -46,6 +46,8 @@ export const onPress = ({ setIcon }) => {
 };
 ```
 
+---
+
 ### `App = ({ config, setConfig }) => JSX`
 
 The App component is renderd on the screen when the plugin is selected, this should have all your config and setting the user can control.
@@ -65,10 +67,20 @@ const App = (props) => {
 };
 ```
 
+---
+
 ### `manifest = Object`
+
+---
 
 ### `init = (config, deck) => function`
 
+---
+
 ### `onPressDown = (config) => void`
 
+---
+
 ### `onPressUp = (config) => void`
+
+---
