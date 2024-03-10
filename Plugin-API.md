@@ -36,7 +36,15 @@ export const App = ({ config, setConfig }) => {
 
 #### `setIcon: fn(string) => void`
 
-This function set an icon conditional. This can be useful for sync action or toggle plugins.** This requires icon to be configured** in [`manifest`](##manifest--object), see manifest section bellow
+> 🟡 INFO- This requires icons to be configured in [`manifest`](##manifest--object) first.
+
+This function set an icon to display, usually based on a condition:
+
+```tsx
+export const onPress = ({ setIcon }) => {
+    if(true) setIcon("on");
+};
+```
 
 ### `App = ({ config, setConfig }) => JSX`
 
