@@ -23,8 +23,9 @@ export const App = ({ config, setConfig }) => {
 };
 ```
 
-
 #### `setIcon: fn(string) => void`
+
+This function set an icon conditional. This can be useful for sync action or toggle plugins.** This requires icon to be configured** in [manifest](#manifest), see manifest section bellow
 
 ### `App = ({ config, setConfig }) => JSX`
 
