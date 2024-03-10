@@ -36,7 +36,7 @@ export const App = ({ config, setConfig }) => {
 
 #### `setIcon: fn(string) => void`
 
-> 🟡 INFO- This requires icons to be configured in [`manifest`](##manifest--object) first.
+> 🟡 INFO- This requires icons to be configured in [`manifest`](#manifest--object) first.
 
 This function set an icon to display, usually based on a condition:
 
