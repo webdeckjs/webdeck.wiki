@@ -4,6 +4,52 @@ Here all the functionality of the plugin api, all params are displayed
 
 ## Plugin API
 
+### App
+
+`App = ({ config, setConfig }) => JSX`
+
+The App component is renderd on the screen when the plugin is selected, this should have all your config and setting the user can control.
+
+| name | Type | Description |
+| :--- | :----: | :--- |
+| config | `object` | The config you set by the setConfig function   |
+| setConfig | `fn(Object)` | Set any user config, merge the old config via `...config` to prevent overwrites |
+
+Here a basic example
+
+```tsx
+const App = ({ config, setConfig }) => {
+  return (
+    <div>
+      <label htmlFor="link">link: </label>
+      <input
+        name="link" 
+        onChange={(e) => setConfig({ ...config, myLink: e.target.value }) } 
+        value={config.myLink|| ""} 
+      />
+    </div>
+  )
+};
+```
+
+---
+
+### manifest
+
+`manifest = Object`
+
+{description}
+
+---
+
+### init
+
+`init = (config, deck) => function`
+
+{description}
+
+---
+
 ### onPress
 
 `onPress = (params) => void`
@@ -53,52 +99,6 @@ export const onPress = ({ setIcon }) => {
     if(true) setIcon("on");
 };
 ```
-
----
-
-### App
-
-`App = ({ config, setConfig }) => JSX`
-
-The App component is renderd on the screen when the plugin is selected, this should have all your config and setting the user can control.
-
-| name | Type | Description |
-| :--- | :----: | :--- |
-| config | `object` | The config you set by the setConfig function   |
-| setConfig | `fn(Object)` | Set any user config, merge the old config via `...config` to prevent overwrites |
-
-Here a basic example
-
-```tsx
-const App = ({ config, setConfig }) => {
-  return (
-    <div>
-      <label htmlFor="link">link: </label>
-      <input
-        name="link" 
-        onChange={(e) => setConfig({ ...config, myLink: e.target.value }) } 
-        value={config.myLink|| ""} 
-      />
-    </div>
-  )
-};
-```
-
----
-
-### manifest
-
-`manifest = Object`
-
-{description}
-
----
-
-### init
-
-`init = (config, deck) => function`
-
-{description}
 
 ---
 
