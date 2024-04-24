@@ -2,9 +2,7 @@
 
 Here all the functionality of the plugin api, all params are displayed
 
-## Plugin API
-
-### App
+## App
 
 `App = ({ config, setConfig }) => JSX`
 
@@ -35,7 +33,7 @@ export default App;
 
 ---
 
-### manifest
+## manifest
 
 `manifest = Object`
 
@@ -81,7 +79,7 @@ export const manifest = {
 
 ---
 
-### init
+## init
 
 `init = (config, deck) => function`
 
@@ -89,7 +87,7 @@ export const manifest = {
 
 ---
 
-### onPress
+## onPress
 
 `onPress = (params) => void`
 
@@ -101,7 +99,7 @@ export const onPress = () => {
 };
 ```
 
-#### params
+### params
 
 `params: Object`
 
@@ -114,7 +112,7 @@ export const onPress = () => {
 | setIcon | `fn(string)` | see [`setIcon`](#seticon-fnstring--void) example bellow.
 | title | `string` | Subtitle given to you plugin.
 
-#### config
+### config
 
 `config: Object`
 
@@ -131,7 +129,7 @@ export const App = ({ config, setConfig }) => {
 };
 ```
 
-#### setIcon
+### setIcon
 
 `setIcon: fn(string) => void`
 
@@ -147,7 +145,7 @@ export const onPress = ({ setIcon }) => {
 
 ---
 
-### onPressDown 
+## onPressDown 
 
 `onPressDown = (config) => void`
 
@@ -155,7 +153,7 @@ export const onPress = ({ setIcon }) => {
 
 ---
 
-### onPressUp
+## onPressUp
 
 `onPressUp = (config) => void`
 
