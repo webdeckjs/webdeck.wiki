@@ -30,6 +30,7 @@ const App = ({ config, setConfig }) => {
     </div>
   )
 };
+export default App;
 ```
 
 ---
@@ -38,7 +39,45 @@ const App = ({ config, setConfig }) => {
 
 `manifest = Object`
 
-{description}
+The manifest file will have all you plugin settings, used to tell webdeck how to consume this plugin.
+
+| name | Type | Description |
+| :--- | :----: | :--- |
+| version| `number` | _(optional)_ The manifest version, current only 1 is available. If no value is provided, falls back to 1 |
+| icons | `Object` | _(optional)_ Setup for you icons that will be used. "default" is required and is the default icon set |
+
+The basic manifest:
+
+
+```tsx
+export const manifest = {
+  version: 1,
+  icons: {
+    ["default"]: {
+      icon: ".....svg path string....",
+    },
+  },
+};
+```
+
+To add more icons, for example when user interacts with the plugin (e.g in this case turn on and off) you can provide additional icons.
+
+```tsx
+export const manifest = {
+  version: 1,
+  icons: {
+    ["default"]: {
+      icon: ".....svg path string....",
+    },
+    ["on"]: {
+      icon: ".....svg path string....",,
+    },
+    ["off"]: {
+      icon: ".....svg path string....",,
+    },
+  },
+};
+```
 
 ---
 
