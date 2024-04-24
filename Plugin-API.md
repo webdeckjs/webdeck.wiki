@@ -60,6 +60,7 @@ This function fire when user click the button, this is the main piece of code to
 export const onPress = () => {
     else alert("hello world");
 };
+```
 
 #### params
 
