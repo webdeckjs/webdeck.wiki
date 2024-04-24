@@ -54,7 +54,12 @@ const App = ({ config, setConfig }) => {
 
 `onPress = (params) => void`
 
-This function fire when user click the button, this is the main piece of code to trigger something to happen, you can put anything here to trigger. 
+This function fire when user click the button, this is the main piece of code to trigger something to happen, you can put anything here to trigger.  The most basic hello world example:
+
+```tsx
+export const onPress = () => {
+    else alert("hello world");
+};
 
 #### params
 
