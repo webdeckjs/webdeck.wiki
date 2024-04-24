@@ -4,11 +4,15 @@ Here all the functionality of the plugin api, all params are displayed
 
 ## Plugin API
 
-### `onPress = (params) => void`
+### onPress
+
+`onPress = (params) => void`
 
 This function fire when user click the button, this is the main piece of code to trigger something to happen, you can put anything here to trigger. 
 
-#### `params: Object`
+#### params
+
+`params: Object`
 
 | name | Type | Description |
 | :--- | :----: | :--- |
@@ -19,7 +23,9 @@ This function fire when user click the button, this is the main piece of code to
 | setIcon | `fn(string)` | see [`setIcon`](#seticon-fnstring--void) example bellow.
 | title | `string` | Subtitle given to you plugin.
 
-#### `config: Object`
+#### config
+
+`config: Object`
 
 The config is an object, and value can be set via the App controller. Example:
 
@@ -34,7 +40,9 @@ export const App = ({ config, setConfig }) => {
 };
 ```
 
-#### `setIcon: fn(string) => void`
+#### setIcon
+
+`setIcon: fn(string) => void`
 
 > 🟡 INFO- This requires icons to be configured in [`manifest`](#manifest--object) first.
 
@@ -48,7 +56,9 @@ export const onPress = ({ setIcon }) => {
 
 ---
 
-### `App = ({ config, setConfig }) => JSX`
+### App
+
+`App = ({ config, setConfig }) => JSX`
 
 The App component is renderd on the screen when the plugin is selected, this should have all your config and setting the user can control.
 
@@ -76,18 +86,34 @@ const App = ({ config, setConfig }) => {
 
 ---
 
-### `manifest = Object`
+### manifest
+
+`manifest = Object`
+
+{description}
 
 ---
 
-### `init = (config, deck) => function`
+### init
+
+`init = (config, deck) => function`
+
+{description}
 
 ---
 
-### `onPressDown = (config) => void`
+### onPressDown 
+
+`onPressDown = (config) => void`
+
+{description}
 
 ---
 
-### `onPressUp = (config) => void`
+### onPressUp
+
+`onPressUp = (config) => void`
+
+{description}
 
 ---
