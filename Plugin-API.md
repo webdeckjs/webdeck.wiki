@@ -43,9 +43,9 @@ The manifest file will have all you plugin settings, used to tell webdeck how to
 | :--- | :----: | :--- |
 | version| `number` | _(optional)_ The manifest version, current only 1 is available. If no value is provided, falls back to 1 |
 | icons | `Object` | _(optional)_ Setup for you icons that will be used. "default" is required and is the default icon set |
+| bespoke | `boolean` | _(optional)_ If you plan to create a bespoke experience. Default drawing to key of icon/text/etc is disabled. |
 
 The basic manifest:
-
 
 ```tsx
 export const manifest = {
@@ -81,9 +81,29 @@ export const manifest = {
 
 ## init
 
-`init = (config, deck) => function`
+`init = (params) => function<destructor>`
 
-{description}
+The init function is called when the plugin is initialized. The definition of initialized is "plugin is loaded AND used on a key". The function is called once per initializion, and a return function can be provided as a destructor. This pattern is very common in react-hooks.
+
+```tsx
+export const init = (params) => {
+    const interval = setInterval(() => {
+        console.log("hello world every 1 second";
+    }, 1000);
+
+    return () => clearInterval(interval )
+};
+```
+
+### params
+
+`params: Object`
+
+| name | Type | Description |
+| :--- | :----: | :--- |
+| drawkey | `function<callback>` | **required more docs** |
+| config | `string` | The configration |
+| keyIndex | `number` | The current index of key this plugin is assigned |
 
 ---
 
