@@ -83,7 +83,7 @@ export const manifest = {
 
 `init = (params) => function<destructor>`
 
-The init function is called when the plugin is initialized. The definition of initialized is "plugin is loaded AND used on a key". The function is called once per initializion, and a return function can be provided as a destructor. This pattern is very common in react-hooks.
+The init function is called when the plugin is initialized. The definition of initialized is "plugin is loaded AND used on a key". The function is called once per initialization, and a return function can be provided as a destruction. This pattern is very common in react-hooks.
 
 ```tsx
 export const init = (params) => {
@@ -101,9 +101,26 @@ export const init = (params) => {
 
 | name | Type | Description |
 | :--- | :----: | :--- |
-| drawkey | `function<callback>` | **required more docs** |
+| drawkey | `function<callback>` | **see draw function bellow** |
 | config | `string` | The configration |
 | keyIndex | `number` | The current index of key this plugin is assigned |
+
+#### drawkey 
+
+`drawkey : fn({ ctx, canvas}) => void`
+
+This function allows you to draw directly to the canvas:
+
+```tsx
+export const init = ({ drawKey, config }) => {
+    drawKey(({ ctx, canvas }) => {
+         ctx.beginPath();
+         ctx.arc(15, 15, 10, 0, 2 * Math.PI);
+         ctx.strokeStyle = "yellow";
+         ctx.stroke();
+    });
+};
+```
 
 ---
 
@@ -132,7 +149,7 @@ export const onPress = () => {
 | setIcon | `fn(string)` | see [`setIcon`](#seticon-fnstring--void) example bellow.
 | title | `string` | Subtitle given to you plugin.
 
-### config
+#### config
 
 `config: Object`
 
@@ -149,7 +166,7 @@ export const App = ({ config, setConfig }) => {
 };
 ```
 
-### setIcon
+#### setIcon
 
 `setIcon: fn(string) => void`
 
