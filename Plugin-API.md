@@ -197,3 +197,45 @@ export const onPress = ({ setIcon }) => {
 {description}
 
 ---
+
+### Live‑preview pattern *(optional)*
+
+If you want your key to redraw the moment the user edits a setting:
+
+```ts
+export const init = ({ drawKey }) => {
+  const render = () => drawKey(({ ctx, canvas }) => {
+    let { color } = getConfig();
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+    ctx.fillStyle = color;
+    ctx.fillRect(0,0,canvas.width,canvas.height);
+  });
+
+  tick();                               // first paint
+  const id = setInterval(tick, 1000);   // repaint every second
+  window.addEventListener("webdeck:plugin-name:update", render);
+  return () => {                        // cleanup
+    clearInterval(id);
+    window.removeEventListener("webdeck-plugin-countdown:update", render);
+  }       
+}
+
+
+const App = ({ config, setConfig }) => {
+  useEffect(() => {
+    window.dispatchEvent(new CustomEvent("webdeck:plugin-name:forceUpdate"));
+  }, [config]);
+  return (
+    <div>
+      <label htmlFor="color">color: </label>
+      <input
+        type="color"
+        id="color"
+        value={config.color || ""}
+        onChange={(e) => setConfig({ ...config, color: e.target.value })}
+      />
+    </div>
+  );
+};
+export default App;
+```
