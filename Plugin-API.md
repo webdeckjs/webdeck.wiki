@@ -182,7 +182,7 @@ export const onPress = ({ setIcon }) => {
 
 ---
 
-## onPressDown / onPressUp
+### onPressDown / onPressUp
 
 Low‑level (optional) hooks for key‑down and key‑up. Same signature as `onPress`.
 
@@ -190,7 +190,7 @@ Low‑level (optional) hooks for key‑down and key‑up. Same signature as `onP
 
 ---
 
-### Live‑preview pattern *(optional)*
+## Live‑preview pattern *(optional)*
 
 If you want your key to redraw the moment the user edits a setting:
 
