@@ -215,7 +215,7 @@ export const init = ({ drawKey }) => {
 
 const App = ({ config, setConfig }) => {
   useEffect(() => {
-    window.dispatchEvent(new CustomEvent("webdeck:plugin-name:forceUpdate"));
+    window.dispatchEvent(new CustomEvent("webdeck:plugin-name:update"));
   }, [config]);
   return (
     <div>
