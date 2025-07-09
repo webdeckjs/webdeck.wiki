@@ -182,19 +182,11 @@ export const onPress = ({ setIcon }) => {
 
 ---
 
-## onPressDown 
+## onPressDown / onPressUp
 
-`onPressDown = (config) => void`
+Low‑level (optional) hooks for key‑down and key‑up. Same signature as `onPress`.
 
-{description}
-
----
-
-## onPressUp
-
-`onPressUp = (config) => void`
-
-{description}
+*Primary use‑case: push‑to‑talk or hold‑for‑action keys.*
 
 ---
 
