@@ -1,4 +1,4 @@
-# Plugin API
+# Plugin API (v1)
 
 Here all the functionality of the plugin api, all params are displayed
 
